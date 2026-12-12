@@ -37,6 +37,16 @@ export const codes: Code[] = [
       'https://search.google.com/local/writereview?placeid=ChIJzXLWKBcrw0cRI0DdWOWtaRM',
     correction: 'M',
   },
+  {
+    // Page des boules de Noël personnalisées (projet Vercel noel-vieuxlille).
+    // ?qr=noel : chaque scan est compté dans Audience, tableau « QR codes ».
+    // En M, l'URL tient dans un code 29×29, aussi léger que celui du site.
+    slug: 'qr-noel',
+    titre: 'Page de Noël',
+    libelle: 'noel.lumvieuxlille.fr',
+    cible: 'https://noel.lumvieuxlille.fr/?qr=noel',
+    correction: 'M',
+  },
 ];
 
 export function rendreSvg(code: Code): Promise<string> {
